@@ -533,6 +533,7 @@ SignalShape (
 			"HEAD1"
 			"Signal Head 1"
 			SigSubType ( SIGNAL_HEAD )
+			SignalFlags ( JN_LINK )
 			SigSubSType ( "SP3TUNDERSINP" )
 		)
 		Include ( "sigcfg_head_caracteristicas.inc" )
@@ -547,6 +548,7 @@ SignalShape (
 			"HEAD1"
 			"Signal Head 1"
 			SigSubType ( SIGNAL_HEAD )
+			SignalFlags ( JN_LINK )
 			SigSubSType ( "SP3TUNIZQSINP" )
 		)
 		Include ( "sigcfg_head_caracteristicas.inc" )
