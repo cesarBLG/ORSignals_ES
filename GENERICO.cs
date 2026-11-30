@@ -978,6 +978,21 @@ namespace ORTS.Scripting.Script
                 sist = Sistemas;
                 forzarParadaSelectiva |= (sist.HasFlag(SistemaSeñalizacion.ETCS_N1) || sist.HasFlag(SistemaSeñalizacion.ETCS_N2)) && !sist.HasFlag(SistemaSeñalizacion.ASFA);
             }
+
+            int velLiberacion = (int)DistMultiSigMR("OVELOCIDADLIBERACION", "NORMAL", false);
+            if (velLiberacion <= 0)
+            {
+                if (esSalida) SharedVariables[KEY_VARIABLE_COMPARTIDA_VELOCIDAD_LIBERACION] = 15;
+                else SharedVariables[KEY_VARIABLE_COMPARTIDA_VELOCIDAD_LIBERACION] = 30;
+            }
+            else if (velLiberacion == 1)
+            {
+                SharedVariables[KEY_VARIABLE_COMPARTIDA_VELOCIDAD_LIBERACION] = 0;
+            }
+            else
+            {
+                SharedVariables[KEY_VARIABLE_COMPARTIDA_VELOCIDAD_LIBERACION] = 15+5*(velLiberacion - 2);
+            }
             
             ActualizarAspectos();
         }

@@ -81,6 +81,7 @@ namespace ORTS.Scripting.Script
         public readonly int KEY_VARIABLE_COMPARTIDA_SISTEMAS_SEÑALIZACION = 200;
         public readonly int KEY_VARIABLE_COMPARTIDA_TIPO_SEÑAL = 201;
         public readonly int KEY_VARIABLE_COMPARTIDA_TIPO_BLOQUEO = 202;
+        public readonly int KEY_VARIABLE_COMPARTIDA_VELOCIDAD_LIBERACION = 203;
         public readonly int KEY_VARIABLE_COMPARTIDA_ESTADO_CANTON = 801;
         public readonly int KEY_VARIABLE_COMPARTIDA_INFO_RUTA = 802;
         public readonly int KEY_VARIABLE_COMPARTIDA_REBASE = 803;

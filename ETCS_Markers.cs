@@ -86,4 +86,22 @@ namespace ORTS.Scripting.Script
             SharedVariables[601] = RouteSet ? NextSignalId("NORMAL") : -1;
         }
     }
+    public class ETCS_VRELEASE : CsSignalScript
+    {
+        public override void Initialize()
+        {
+            MstsSignalAspect = (Aspect)1;
+            for (int i=2; i<8; i++)
+            {
+                if (HasHead(i-1))
+                {
+                    MstsSignalAspect = (Aspect)i;
+                    break;
+                }
+            }
+        }
+        public override void Update()
+        {
+        }
+    }
 }

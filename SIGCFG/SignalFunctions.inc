@@ -1,5 +1,5 @@
 
-ORTSSignalFunctions ( 40
+ORTSSignalFunctions ( 41
     ORTSSignalFunctionType ( INDAGUJAS )
 
     ORTSSignalFunctionType ( OPEDALPN_T )
@@ -42,6 +42,7 @@ ORTSSignalFunctions ( 40
     ORTSSignalFunctionType ( ETCS_LEVEL )
     ORTSSignalFunctionType ( ETCS_PACKET )
     ORTSSignalFunctionType ( ETCS_CFG )
+    ORTSSignalFunctionType ( OVELOCIDADLIBERACION )
     ORTSSignalFunctionType ( VELOCIDAD SPEED )
     ORTSSignalFunctionType ( LZB )
     ORTSSignalFunctionType ( ATO )

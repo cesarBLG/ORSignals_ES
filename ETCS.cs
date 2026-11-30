@@ -271,14 +271,7 @@ namespace ORTS.Scripting.Script
             }
             if (maxToClear == 0)
             {
-                TipoSeñal t = (TipoSeñal)IdSignalLocalVariable(SenalAsociada, 201);
-                float dangerPoint = 50;
-                int vrelease = 15;
-                if (t != TipoSeñal.Ninguno && t.HasFlag(TipoSeñal.Intermedia))
-                {
-                    vrelease = 30;
-                    dangerPoint = 100;
-                }
+                (int vrelease, float dangerPoint) = getDPData(SenalAsociada);
                 ma += "0000000"+"0000000"+"0000000000"+"00000";
                 int ahead = -1;
                 for (int i=0;; i++)
@@ -316,7 +309,7 @@ namespace ORTS.Scripting.Script
                     sig = NextSignalId("NORMAL", i);
                     for (int j=npn;; j++)
                     {
-                        int pn = NextSignalId("OLPN_T", npn);
+                        int pn = NextSignalId("OLPN_T", j);
                         if (sig >= 0 && pn >= 0 && IdSignalLocalVariable(pn, KeyNextSignalId) == sig)
                         {
                             if (first)
@@ -353,23 +346,9 @@ namespace ORTS.Scripting.Script
                     if (maxToClear == 1 && nsignals > 0) stop = true;
                     if (stop)
                     {
-                        if (sig < 0)
-                        {
-                            vrelease = 10;
-                            dangerPoint = 10;
-                            sectionLength = "{(EoADistanceM(0)-10)-(" + startRef + ")}";
-                        }
+                        if (sig < 0) sectionLength = "0";//"{(EoADistanceM(0)-10)-(" + startRef + ")}";
                         else sectionLength = "{NextSignalDistanceM(" + i + ")-(" + startRef + ")}";
-                        if (t != TipoSeñal.Ninguno && (t.HasFlag(TipoSeñal.Intermedia) || t.HasFlag(TipoSeñal.Avanzada)))
-                        {
-                            vrelease = 30;
-                            dangerPoint = 100;
-                        }
-                        else if (t != TipoSeñal.Ninguno && t.HasFlag(TipoSeñal.Topera))
-                        {
-                            vrelease = 10;
-                            dangerPoint = 10;
-                        }
+                        (vrelease, dangerPoint) = getDPData(sig);
                         break;
                     }
                     if (esInicioRuta && section < maxsections)
@@ -388,6 +367,17 @@ namespace ORTS.Scripting.Script
                 ma += "0"+"1"+format_etcs_distance(dangerPoint)+format_etcs_speedKpH(vrelease)+"0";
             }
             return create_packet(12, ma, 1);
+        }
+        (int, float) getDPData(int sig)
+        {
+            int vrelease = sig < 0 ? 10 : IdSignalLocalVariable(sig, 202);
+            float ddp = 0;
+            if (vrelease == 30) ddp = 110;
+            else if (vrelease == 25) ddp = 95;
+            else if (vrelease == 20) ddp = 85;
+            else if (vrelease == 15) ddp = 75;
+            else ddp = 10;
+            return (vrelease, ddp);
         }
         string construirSeccion(int SenalAsociada, bool Infill, string longitud, int sectionNumber, int senalInicioSeccion, int senalFinSeccion, int nsignals)
         {
