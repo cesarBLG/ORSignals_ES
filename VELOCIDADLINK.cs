@@ -9,10 +9,11 @@ namespace ORTS.Scripting.Script
 {
 	/// <summary>
 	/// Speed limit of the route through the junction linked to the signal item, shown while that route is set.
-	/// The speed is given by the heads of the shape (head i, from 1 to 9, adds 5*2^(i-1) km/h). Each limit
-	/// has its own aspect in sigcfg (SignalTypes_ETCS.inc), so that multiplayer clients, which do not run
-	/// the script, take the limit from the aspect sent by the server: the highest limit not above the speed
-	/// of the heads (30 km/h below it). STOP, with no limit: route not set, or no speed heads.
+	/// The speed is given by the heads of the shape (head i, from 1 to 9, adds 5*2^(i-1) km/h), and the script
+	/// sets that exact limit. The limits per aspect in sigcfg (SignalTypes_ETCS.inc) are only for multiplayer
+	/// clients, which do not run the script and take the limit from the aspect sent by the server: the highest
+	/// limit not above the speed of the heads (30 km/h below it).
+	/// STOP, with no limit: route not set, or no speed heads.
 	/// </summary>
 	public class VELOCIDADLINK : CsSignalScript
 	{
@@ -36,6 +37,7 @@ namespace ORTS.Scripting.Script
 				{
 					if (Limites[i] <= velocidad) aspectoRuta = Aspectos[i];
 				}
+				SetSpeedLimit(velocidad/3.6f, velocidad/3.6f, false, false, false, false);
 			}
 			SpeedLimitSetByScript = false;
 		}
@@ -43,6 +45,7 @@ namespace ORTS.Scripting.Script
 		public override void Update()
 		{
 			MstsSignalAspect = RouteSet ? aspectoRuta : Aspect.Stop;
+			SpeedLimitSetByScript = MstsSignalAspect != Aspect.Stop;
 			DrawState = DefaultDrawState(MstsSignalAspect);
 		}
 	}
