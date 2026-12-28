@@ -250,6 +250,7 @@ namespace ORTS.Scripting.Script
             SharedVariables[KEY_VARIABLE_COMPARTIDA_SUCESION_AUTOMATICA] = SucesionAutomatica ? 1 : 0;
             
             CalcularAspecto();
+            UpdatePN();
             SetSNCA();
             
             ProducirFusion();
@@ -871,6 +872,27 @@ namespace ORTS.Scripting.Script
                     return InfoRuta.AG_DES_SENAL_A_PREC;
             }
             return InfoRuta.NO_INSTALADO;
+        }
+        void UpdatePN()
+        {
+            int next_id = NextSignalId("NORMAL");
+            int pn_id = NextSignalId("OLPN_T");
+            if (pn_id < 0) return;
+            int tipo = IdSignalLocalVariable(pn_id, KEY_VARIABLE_COMPARTIDA_TIPO_SEÑAL);
+            if (IdSignalLocalVariable(pn_id, KEY_VARIABLE_COMPARTIDA_SIG_SENAL) != next_id) return;
+            if ((tipo > 1 && aspectoEstaSenal != AspectoParada) || (tipo == 1 && aspectoEstaSenal != Aspecto.RebaseAutorizado))
+            {
+                int est = IdSignalLocalVariable(pn_id, KEY_VARIABLE_COMPARTIDA_ASPECTO_EXTENDIDO);
+                if ((est == 0 || est == 3)/* && ApproachControlPosition(500)*/)
+                {
+                    SendSignalMessage(pn_id, "PEDAL_ACTIVO");
+                }
+                Aspect asp = IdSignalAspect(pn_id, "OLPN_T");
+                if (asp == Aspect.Approach_1 || asp == Aspect.Approach_3)
+                {
+                    aspectoEstaSenal = AspectoParada;
+                }
+            }
         }
 
         bool IsPreparada()

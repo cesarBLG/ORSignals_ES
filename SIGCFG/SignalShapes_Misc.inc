@@ -41,12 +41,24 @@ SignalShape (
 SignalShape (
 	"OLPN.s"
 	"RENFE Senal Oculta Paso a nivel"
-	SignalSubObjs ( 1
+	SignalSubObjs ( 3
 		SignalSubObj ( 0
 			"HEAD1"
 			"Signal Head 1"
 			SigSubType ( SIGNAL_HEAD )
 			SigSubSType ( "OLPN" )
+		)
+		SignalSubObj ( 1
+			"DECOR"
+			"Afectado por maniobras"
+			SigSubType ( DECOR )
+			SignalFlags ( OPTIONAL )
+		)
+		SignalSubObj ( 2
+			"DECOR"
+			"Afectado por salidas"
+			SigSubType ( DECOR )
+			SignalFlags ( OPTIONAL )
 		)
 	)
 )

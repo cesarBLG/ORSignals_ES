@@ -75,11 +75,33 @@ namespace ORTS.Scripting.Script
                 TemporizadorPedal.Start();
                 
                 MstsSignalAspect = Aspect.Approach_1;
-                
+
                 bool falloPedal = rand.Next(50) == 1;
-                if (!falloPedal)
+                if (!falloPedal && id != -1)
                 {
-                    if (id != -1) SendSignalMessage(id, "PEDAL_ACTIVO");
+                    int tipo = IdSignalLocalVariable(id, 201);
+                    int sig_id = IdSignalLocalVariable(id, 150);
+                    bool send = true;
+                    if (tipo > 0)
+                    {
+                        for (int i=0; i<10; i++)
+                        {
+                            int normal_id = NextSignalId("NORMAL", i);
+                            if (normal_id == sig_id) break;
+                            if (normal_id < 0)
+                            {
+                                send = false;
+                                break;
+                            }
+                            Aspect asp = IdSignalAspect(normal_id, "NORMAL");
+                            if (asp == Aspect.Stop || asp == Aspect.StopAndProceed)
+                            {
+                                send = false;
+                                break;
+                            }
+                        }
+                    }
+                    if (send) SendSignalMessage(id, "PEDAL_ACTIVO");
                 }
             }
             DrawState = DefaultDrawState(MstsSignalAspect);
@@ -96,14 +118,29 @@ namespace ORTS.Scripting.Script
             Armado,
             DesarmeTiempo
         }
+        enum TipoPN
+        {
+            Automatico,
+            AfectadoM,
+            AfectadoS,
+            Enclavado,
+        }
         float TiempoArmado;
         EstadoPN Estado = EstadoPN.Desarmado;
+        TipoPN Tipo = TipoPN.Automatico;
+        int KEY_ESTADO=101;
+        int KEY_TIPO=201;
+        int KEY_NEXT_SIGNAL_ID=150;
         public override void Initialize()
         {
+            if (HasHead(2)) Tipo = TipoPN.AfectadoS;
+            else if (HasHead(1)) Tipo = TipoPN.AfectadoM;
+            MstsSignalAspect = Aspect.Approach_3;
+            SharedVariables[KEY_TIPO] = (int)Tipo;
         }
         public override void Update()
         {
-            if (PedalActivo && Estado == EstadoPN.Desarmado)
+            if (PedalActivo && (Estado == EstadoPN.Desarmado || Estado == EstadoPN.DesarmeTiempo))
             {
                 TiempoArmado = ClockTime();
                 MstsSignalAspect = Aspect.Approach_1;
@@ -142,7 +179,8 @@ namespace ORTS.Scripting.Script
                 Estado = EstadoPN.Desarmado;
                 PedalActivo = false;
             }
-            SharedVariables[150] = NextSignalId("NORMAL");
+            SharedVariables[KEY_ESTADO] = (int)Estado;
+            SharedVariables[KEY_NEXT_SIGNAL_ID] = NextSignalId("NORMAL");
             DrawState = DefaultDrawState(MstsSignalAspect);
         }
         public override void HandleSignalMessage(int id, string message)
