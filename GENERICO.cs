@@ -880,10 +880,10 @@ namespace ORTS.Scripting.Script
             if (pn_id < 0) return;
             int tipo = IdSignalLocalVariable(pn_id, KEY_VARIABLE_COMPARTIDA_TIPO_SEÑAL);
             if (IdSignalLocalVariable(pn_id, KEY_VARIABLE_COMPARTIDA_SIG_SENAL) != next_id) return;
-            if ((tipo > 1 && aspectoEstaSenal != AspectoParada) || (tipo == 1 && aspectoEstaSenal != Aspecto.RebaseAutorizado))
+            if (aspectoEstaSenal != AspectoParada && (tipo > 1 || (tipo == 1 && aspectoEstaSenal != Aspecto.RebaseAutorizado)))
             {
                 int est = IdSignalLocalVariable(pn_id, KEY_VARIABLE_COMPARTIDA_ASPECTO_EXTENDIDO);
-                if ((est == 0 || est == 3)/* && ApproachControlPosition(500)*/)
+                if ((est == 0 || est == 3) && ApproachControlPosition(esLiberacion ? 1000 : 500, esLiberacion))
                 {
                     SendSignalMessage(pn_id, "PEDAL_ACTIVO");
                 }

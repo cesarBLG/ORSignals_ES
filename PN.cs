@@ -8,34 +8,25 @@ using System.Threading.Tasks;
 
 namespace ORTS.Scripting.Script
 {
-    /*public class PN : CsSignalScript
+    public class PN : CsSignalScript
     {
         public override void Initialize()
         {
         }
         public override void Update()
         {
-            var next_state = NextSignalAspect("OLPN_T");
-            var next_state_normal = NextSignalAspect("NORMAL");
+            int id = NextSignalId("OLPN_T");
+            var next_state = IdSignalAspect(id, "OLPN_T");
+            int tipo = IdSignalLocalVariable(id, 201);
             if (next_state == Aspect.Clear_2)
             {
                 MstsSignalAspect = Aspect.Clear_2;
-                
-                if (next_state_normal == Aspect.Stop)
-                {
-                    MstsSignalAspect = Aspect.Approach_1; 
-                }
             }
             else if (next_state == Aspect.Approach_2)
             {
                 MstsSignalAspect = Aspect.Approach_2;
-                
-                if (next_state_normal == Aspect.Stop)
-                {
-                    MstsSignalAspect = Aspect.Approach_1; 
-                }
-            }	
-            else if (next_state == Aspect.Approach_1)
+            }
+            else if (next_state == Aspect.Approach_1 || tipo > 0)
             {
                 MstsSignalAspect = Aspect.Approach_1;
             }
@@ -43,13 +34,32 @@ namespace ORTS.Scripting.Script
             {
                 MstsSignalAspect = Aspect.Approach_3;
             }
-            
-            if (ApproachControlPosition(400, true) && next_state_normal == next_state_normal == Aspect.Stop)
+            DrawState = DefaultDrawState(MstsSignalAspect);
+        }
+    }
+    public class OPN : CsSignalScript
+    {
+        public override void Initialize()
+        {
+        }
+        public override void Update()
+        {
+            var next_state = IdSignalAspect(NextSignalId("PN_T"), "PN_T");
+            if (next_state == Aspect.Clear_2)
+            {
+                MstsSignalAspect = Aspect.Clear_2;
+            }
+            else if (next_state == Aspect.Approach_2)
+            {
+                MstsSignalAspect = Aspect.Approach_2;
+            }
+            else
             {
                 MstsSignalAspect = Aspect.Approach_1;
             }
+            DrawState = DefaultDrawState(MstsSignalAspect);
         }
-    }*/
+    }
     public class OPEDALPN : CsSignalScript
     {
         Timer TemporizadorPedal;
@@ -94,7 +104,7 @@ namespace ORTS.Scripting.Script
                                 break;
                             }
                             Aspect asp = IdSignalAspect(normal_id, "NORMAL");
-                            if (asp == Aspect.Stop || asp == Aspect.StopAndProceed)
+                            if (asp == Aspect.Stop)
                             {
                                 send = false;
                                 break;
