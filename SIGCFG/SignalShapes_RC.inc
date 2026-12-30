@@ -1,7 +1,7 @@
 
 SignalShape (
 	"ESRNindagu_MASTER_EAEC.s"
-	"RENFE MASTER ECEAC"
+	"EAEC Master (ECEAC)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -14,7 +14,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_RC_PASO.s"
-	"RENFE RC para dar señal de paso"
+	"RC Señal de paso"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -27,7 +27,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_RC_PASO_aux.s"
-	"RENFE RC para dar señal de paso aux"
+	"RC Señal de paso aux"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -40,7 +40,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_RC_SALIDA.s"
-	"RENFE RC para dar señal de MT"
+	"RC Señal de MT"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -53,7 +53,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_RC_SALIDA_aux.s"
-	"RENFE RC para dar señal de MT aux"
+	"RC Señal de MT aux"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -66,7 +66,7 @@ SignalShape (
 
 SignalShape (
 	"PostedC.s"
-	"RENFE Cartelon C"
+	"CARTEL Cartelón C"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"

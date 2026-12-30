@@ -25,18 +25,280 @@ SignalType ( "GIFIZSPIVAMASTILAVANZADA_60_I"
 	Include ( "sigcfg_vel_aprec_GIF.inc" )
 )
 
-SignalType ( "GIFDEPAP70SOLOAPARA"
+SignalType ( "GIFDEPAP"
 	SignalFnType ( PPREANUNCIO )
 	ORTSScript(PAPGENERICO)
-	SignalLightTex ( "7PAP" )
-	Include ( "sigcfg_preanuncio_GIF.inc" )
+	SignalLightTex ( "6PAP" )
+	SignalLights ( 11
+		SignalLight ( 0 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "5PAP" )
+		)
+		SignalLight ( 1 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "6PAP" )
+		)
+		SignalLight ( 2 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "7PAP" )
+		)
+		SignalLight ( 3 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "8PAP" )
+		)
+		SignalLight ( 4 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "9PAP" )
+		)
+		SignalLight ( 5 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "10PAP" )
+		)
+		SignalLight ( 6 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "11PAP" )
+		)
+		SignalLight ( 7 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "12PAP" )
+		)
+		SignalLight ( 8 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "13PAP" )
+		)
+		SignalLight ( 9 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "14PAP" )
+		)
+		SignalLight ( 10 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "15PAP" )
+		)
+	)
+	SignalDrawStates ( 12
+		SignalDrawState ( 0
+			"Unlit"
+		)
+		SignalDrawState ( 1
+			"PAP50"
+			DrawLights ( 1
+				DrawLight ( 0 )
+			)
+		)
+		SignalDrawState ( 2
+			"PAP60"
+			DrawLights ( 1
+				DrawLight ( 1 )
+			)
+		)
+		SignalDrawState ( 3
+			"PAP70"
+			DrawLights ( 1
+				DrawLight ( 2 )
+			)
+		)
+		SignalDrawState ( 4
+			"PAP80"
+			DrawLights ( 1
+				DrawLight ( 3 )
+			)
+		)
+		SignalDrawState ( 5
+			"PAP90"
+			DrawLights ( 1
+				DrawLight ( 4 )
+			)
+		)
+		SignalDrawState ( 6
+			"PAP100"
+			DrawLights ( 1
+				DrawLight ( 5 )
+			)
+		)
+		SignalDrawState ( 7
+			"PAP110"
+			DrawLights ( 1
+				DrawLight ( 6 )
+			)
+		)
+		SignalDrawState ( 8
+			"PAP120"
+			DrawLights ( 1
+				DrawLight ( 7 )
+			)
+		)
+		SignalDrawState ( 9
+			"PAP130"
+			DrawLights ( 1
+				DrawLight ( 8 )
+			)
+		)
+		SignalDrawState ( 10
+			"PAP140"
+			DrawLights ( 1
+				DrawLight ( 9 )
+			)
+		)
+		SignalDrawState ( 11
+			"PAP150"
+			DrawLights ( 1
+				DrawLight ( 10 )
+			)
+		)
+	)
+	SignalAspects ( 2
+		SignalAspect ( CLEAR_1			"Unlit"			)
+		SignalAspect ( APPROACH_3		"PAP60"		)
+	)
 )
 
-SignalType ( "GIFIZPAP70SOLOAPARA"
+SignalType ( "GIFIZPAP"
 	SignalFnType ( PPREANUNCIO )
 	ORTSScript(PAPGENERICO)
-	SignalLightTex ( "7PAP" )
-	Include ( "sigcfg_preanuncio_GIF.inc" )
+	SignalLightTex ( "6PAP" )
+	SignalLights ( 11
+		SignalLight ( 0 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "5PAP" )
+		)
+		SignalLight ( 1 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "6PAP" )
+		)
+		SignalLight ( 2 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "7PAP" )
+		)
+		SignalLight ( 3 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "8PAP" )
+		)
+		SignalLight ( 4 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "9PAP" )
+		)
+		SignalLight ( 5 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "10PAP" )
+		)
+		SignalLight ( 6 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "11PAP" )
+		)
+		SignalLight ( 7 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "12PAP" )
+		)
+		SignalLight ( 8 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "13PAP" )
+		)
+		SignalLight ( 9 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "14PAP" )
+		)
+		SignalLight ( 10 "Amber Light"
+			Position ( 0.47 2.29 0.14 )
+			Radius ( 0.34 )
+			ORTSSignalLightTex( "15PAP" )
+		)
+	)
+	SignalDrawStates ( 12
+		SignalDrawState ( 0
+			"Unlit"
+		)
+		SignalDrawState ( 1
+			"PAP50"
+			DrawLights ( 1
+				DrawLight ( 0 )
+			)
+		)
+		SignalDrawState ( 2
+			"PAP60"
+			DrawLights ( 1
+				DrawLight ( 1 )
+			)
+		)
+		SignalDrawState ( 3
+			"PAP70"
+			DrawLights ( 1
+				DrawLight ( 2 )
+			)
+		)
+		SignalDrawState ( 4
+			"PAP80"
+			DrawLights ( 1
+				DrawLight ( 3 )
+			)
+		)
+		SignalDrawState ( 5
+			"PAP90"
+			DrawLights ( 1
+				DrawLight ( 4 )
+			)
+		)
+		SignalDrawState ( 6
+			"PAP100"
+			DrawLights ( 1
+				DrawLight ( 5 )
+			)
+		)
+		SignalDrawState ( 7
+			"PAP110"
+			DrawLights ( 1
+				DrawLight ( 6 )
+			)
+		)
+		SignalDrawState ( 8
+			"PAP120"
+			DrawLights ( 1
+				DrawLight ( 7 )
+			)
+		)
+		SignalDrawState ( 9
+			"PAP130"
+			DrawLights ( 1
+				DrawLight ( 8 )
+			)
+		)
+		SignalDrawState ( 10
+			"PAP140"
+			DrawLights ( 1
+				DrawLight ( 9 )
+			)
+		)
+		SignalDrawState ( 11
+			"PAP150"
+			DrawLights ( 1
+				DrawLight ( 10 )
+			)
+		)
+	)
+	SignalAspects ( 2
+		SignalAspect ( CLEAR_1			"Unlit"			)
+		SignalAspect ( APPROACH_3		"PAP60"		)
+	)
 )
 
 SignalType ( "SPIAI60GIF"

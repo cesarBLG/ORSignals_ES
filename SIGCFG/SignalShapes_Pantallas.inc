@@ -1,7 +1,7 @@
 
 SignalShape (
 	"ESRNindagu_PAP.s"
-	"RENFE Panel PAP"
+	"PANTALLA PAP"
 	SignalSubObjs ( 8
 		SignalSubObj ( 0
 			"HEAD1"
@@ -56,7 +56,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP.s"
-	"RENFE Panel Aguja 60 Der Av SP"
+	"PANTALLA Aguja 60 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -70,7 +70,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP2.s"
-	"RENFE Panel Aguja 60 Izq Av SP"
+	"PANTALLA Aguja 60 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -85,7 +85,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP3.s"
-	"RENFE Panel Aguja Directa Av SP"
+	"PANTALLA Aguja directa Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -99,7 +99,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP14.s"
-	"RENFE Panel Aguja 20 Derecha Av SP"
+	"PANTALLA Aguja 20 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -113,7 +113,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP15.s"
-	"RENFE Panel Aguja 20 Izquierda Av SP"
+	"PANTALLA Aguja 20 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -127,7 +127,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP4.s"
-	"RENFE Panel Aguja 30 Derecha Av SP"
+	"PANTALLA Aguja 30 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -141,7 +141,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP5.s"
-	"RENFE Panel Aguja 30 Izquierda Av SP"
+	"PANTALLA Aguja 30 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -155,7 +155,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP6.s"
-	"RENFE Panel Aguja 40 Derecha Av SP"
+	"PANTALLA Aguja 40 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -169,7 +169,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP7.s"
-	"RENFE Panel Aguja 40 Izquierda Av SP"
+	"PANTALLA Aguja 40 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -183,7 +183,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP8.s"
-	"RENFE Panel Aguja 50 Derecha Av SP"
+	"PANTALLA Aguja 50 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -197,7 +197,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP9.s"
-	"RENFE Panel Aguja 50 Izquierda Av SP"
+	"PANTALLA Aguja 50 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -211,7 +211,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP16.s"
-	"RENFE Panel Aguja 80 Derecha Av SP"
+	"PANTALLA Aguja 80 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -225,7 +225,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP17.s"
-	"RENFE Panel Aguja 80 Izquierda Av SP"
+	"PANTALLA Aguja 80 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -239,7 +239,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP10.s"
-	"RENFE Panel Aguja 100 Derecha Av SP"
+	"PANTALLA Aguja 100 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -253,7 +253,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP11.s"
-	"RENFE Panel Aguja 100 Izquierda Av SP"
+	"PANTALLA Aguja 100 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -267,7 +267,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP12.s"
-	"RENFE Panel Aguja 160 Derecha Av SP"
+	"PANTALLA Aguja 160 Der Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -281,7 +281,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_SP13.s"
-	"RENFE Panel Aguja 160 Izquierda Av SP"
+	"PANTALLA Aguja 160 Izq Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -295,7 +295,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_20_d.s"
-	"RENFE Panel Aguja 20 Derecha Avanzada SP"
+	"PANTALLA Aguja 20 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -309,7 +309,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_20_i.s"
-	"RENFE Panel Aguja 20 Izquierda Avanzada SP"
+	"PANTALLA Aguja 20 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -323,7 +323,7 @@ SignalShape (
 	
 SignalShape (
 	"ESRNindagumastilavanzada_40_d.s"
-	"RENFE Panel Aguja 40 Derecha Avanzada SP"
+	"PANTALLA Aguja 40 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -337,7 +337,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_40_i.s"
-	"RENFE Panel Aguja 40 Izquierda Avanzada SP"
+	"PANTALLA Aguja 40 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -351,7 +351,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_45_d.s"
-	"RENFE Panel Aguja 45 Derecha Avanzada SP"
+	"PANTALLA Aguja 45 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -365,7 +365,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_45_i.s"
-	"RENFE Panel Aguja 45 Izquierda Avanzada SP"
+	"PANTALLA Aguja 45 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -379,7 +379,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_50_d.s"
-	"RENFE Panel Aguja 50 Derecha Avanzada SP"
+	"PANTALLA Aguja 50 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -393,7 +393,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_50_i.s"
-	"RENFE Panel Aguja 50 Izquierda Avanzada SP"
+	"PANTALLA Aguja 50 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -407,7 +407,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_60_d.s"
-	"RENFE Panel Aguja 60 Derecha Avanzada SP"
+	"PANTALLA Aguja 60 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -421,7 +421,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_60_i.s"
-	"RENFE Panel Aguja 60 Izquierda Avanzada SP"
+	"PANTALLA Aguja 60 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -435,7 +435,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_100_d.s"
-	"RENFE Panel Aguja 100 Derecha Avanzada SP"
+	"PANTALLA Aguja 100 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -449,7 +449,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_100_i.s"
-	"RENFE Panel Aguja 100 Izquierda Avanzada SP"
+	"PANTALLA Aguja 100 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -463,7 +463,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_160_d.s"
-	"RENFE Panel Aguja 160 Derecha Avanzada SP"
+	"PANTALLA Aguja 160 Der avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -477,7 +477,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagumastilavanzada_160_i.s"
-	"RENFE Panel Aguja 160 Izquierda Avanzada SP"
+	"PANTALLA Aguja 160 Izq avanzada sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"

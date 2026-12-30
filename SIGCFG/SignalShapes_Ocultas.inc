@@ -1,7 +1,7 @@
 
 SignalShape (
 	"ESRNindagu_OPAP.s"
-	"RENFE Oculto PAP"
+	"OCULTA PAP (OPAP)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -15,7 +15,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_OLIB.s"
-	"RENFE Oculto Senal Liberacion"
+	"OCULTA Liberación (OLIB)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -29,7 +29,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_I_PREA_SIG_APREC_A_VL.s"
-	"RENFE Oculto I PREA a VL Sen Sig APREC"
+	"OCULTA I_PREA_SIG_APREC_A_VL (PREA a VL, sig. APREC)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -43,7 +43,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_I_PREA_SIG_APARA_A_VL.s"
-	"RENFE Oculto I PREA a VL Sen Sig APARA"
+	"OCULTA I_PREA_SIG_APARA_A_VL (PREA a VL, sig. APARA)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -57,7 +57,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_I_VL_A_APREC.s"
-	"RENFE Oculto de VL a APREC"
+	"OCULTA I_VL_A_APREC (VL a APREC)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -71,7 +71,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_I_VL_A_VLC.s"
-	"RENFE Oculto de VL a VLC"
+	"OCULTA I_VL_A_VLC (VL a VLC)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -85,7 +85,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_APARADA_INMEDIATA.s"
-	"RENFE Oculto de Anuncio Parada Inmediata"
+	"OCULTA APARADA_INMEDIATA (anuncio de parada inmediata)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -99,7 +99,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_PREA_SIG_PREA.s"
-	"RENFE Oculto PREA sig PREA"
+	"OCULTA F_PREA_SIG_PREA (PREA sig. PREA)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -113,7 +113,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_VLC_SIG_VLC.s"
-	"RENFE Oculto VLC sig VLC"
+	"OCULTA F_VLC_SIG_VLC (VLC sig. VLC)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -127,7 +127,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_APARA_SIG_APARA.s"
-	"RENFE Oculto APARA sig APARA"
+	"OCULTA F_APARA_SIG_APARA (APARA sig. APARA)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -141,7 +141,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_APREC_SIG_APARA.s"
-	"RENFE Oculto APREC sig APARA"
+	"OCULTA F_APREC_SIG_APARA (APREC sig. APARA)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -155,7 +155,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_VL.s"
-	"RENFE Oculto que fuerza VL si libre"
+	"OCULTA F_VL (fuerza VL si libre)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -169,7 +169,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_PARADA.s"
-	"RENFE Oculto que fuerza parada"
+	"OCULTA F_PARADA (fuerza parada)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -183,7 +183,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_F_REBASE.s"
-	"RENFE Oculto que fuerza rebase"
+	"OCULTA F_REBASE (fuerza rebase)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -197,7 +197,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_B_DOSCIENTOS.s"
-	"RENFE Oculto VLC sig APREC APARA PREA"
+	"OCULTA B_DOSCIENTOS (VLC sig. APREC/APARA/PREA)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -211,7 +211,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_R_DESTELLOS.s"
-	"RENFE Oculto rebase auto destellos"
+	"OCULTA R_DESTELLOS (rebase automático destellos)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -225,7 +225,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_R_CORTO.s"
-	"RENFE Oculto rebase corta distancia"
+	"OCULTA R_CORTO (rebase corta distancia)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -239,7 +239,7 @@ SignalShape (
 	
 SignalShape (
 	"ESRNindagu_R_APARADA.s"
-	"RENFE Oculto reposo anuncio de parada"
+	"OCULTA R_APARADA (reposo anuncio de parada)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -253,7 +253,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_R_VL.s"
-	"RENFE Oculto reposo via libre"
+	"OCULTA R_VL (reposo vía libre)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -267,7 +267,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_M_V_DESV.s"
-	"RENFE Oculto marcador via desviada"
+	"OCULTA M_V_DESV (marcador vía desviada)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -281,7 +281,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNOcul.s"
-	"ESRN Señal oculta"
+	"OCULTA Señal oculta (ESRNOcul)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"

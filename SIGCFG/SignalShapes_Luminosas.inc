@@ -1,7 +1,7 @@
 
 SignalShape (
 	"ESRN_Mono4Focos_Pequeno.s"
-	"RENFE Lum Mono Pequeño 4 focos VRAB"
+	"LUM Mono 4 focos VRAB pequeña"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -16,7 +16,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono4Focos_Izq_Pequeno.s"
-	"RENFE Lum Mono Pequeño 4 focos Izq VRAB"
+	"LUM Mono 4 focos Izq VRAB pequeña"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -31,7 +31,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono3Focos_Pequeno.s"
-	"RENFE Lum Mono Pequeño 3 focos Izq VRB"
+	"LUM Mono 3 focos VRB pequeña"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -46,7 +46,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono3Focos_Izq_Pequeno.s"
-	"RENFE Lum Mono Pequeño 3 focos Izq VRB "
+	"LUM Mono 3 focos Izq VRB pequeña"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -61,7 +61,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono4Focos.s"
-	"RENFE Lum Mono 4 focos VRAB"
+	"LUM Mono 4 focos VRAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -76,7 +76,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono4Focos_Izq.s"
-	"RENFE Lum Mono 4 focos Izq VRAB"
+	"LUM Mono 4 focos Izq VRAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -91,7 +91,7 @@ SignalShape (
 
 SignalShape (
 	"mono4luces7.s"
-	"RENFE Lum VRB Mono Salida BEM BT BAU BLAB"
+	"LUM Mono VRB salida BEM BT BAU BLAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -106,7 +106,7 @@ SignalShape (
 
 SignalShape (
 	"mono4luces7_izq.s"
-	"RENFE Lum VRB Mono Salida BEM BT BAU BLAB izq"
+	"LUM Mono VRB salida BEM BT BAU BLAB Izq"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -121,7 +121,7 @@ SignalShape (
 
 SignalShape (
 	"2lucessinamarilloP.s"
-	"RENFE Lum 3 focos VR Salida BLA Permisiva"
+	"LUM 2 focos VR salida BLA permisiva (caja de 3)"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -135,7 +135,7 @@ SignalShape (
 
 SignalShape (
 	"2lucessinamarillo.s"
-	"RENFE Lum 3 focos VR Salida BLA"
+	"LUM 2 focos VR salida BLA (caja de 3)"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -149,7 +149,7 @@ SignalShape (
 
 SignalShape (
 	"preavanzada.s"
-	"RENFE Lum 1 foco V Preavanzada"
+	"LUM 1 foco V preavanzada"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -163,7 +163,7 @@ SignalShape (
 
 SignalShape (
 	"2lucessinverde.s"
-	"RENFE Lum 3 focos RA Entrada Sin Verde"
+	"LUM 2 focos RA entrada sin verde (caja de 3)"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -177,7 +177,7 @@ SignalShape (
 
 SignalShape (
 	"3luces.s"
-	"RENFE Lum 3 focos VRA Intermedia"
+	"LUM 3 focos VRA intermedia"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -192,7 +192,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Luminosa_3_focos_Tunel_Izq.s"
-	"RENFE Lum 3 focos Tunel Izq VRA Intermedia"
+	"LUM 3 focos Túnel Izq VRA intermedia"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -207,7 +207,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Luminosa_3_focos_Tunel_Der.s"
-	"RENFE Lum 3 focos Tunel Der VRA Intermedia"
+	"LUM 3 focos Túnel Der VRA intermedia"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -222,7 +222,7 @@ SignalShape (
 
 SignalShape (
 	"perm.s"
-	"RENFE Lum 3 focos VRA Intermedia Permisiva"
+	"LUM 3 focos VRA intermedia permisiva"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -236,7 +236,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1.s"
-	"RENFE Lum 3+1 focos VRAB"
+	"LUM 3+1 focos VRAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -251,7 +251,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Luminosa_3+1_focos_Tunel_Izq.s"
-	"RENFE Lum 3+1 focos Tunel Izq VRAB"
+	"LUM 3+1 focos Túnel Izq VRAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -266,7 +266,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Luminosa_3+1_focos_Tunel_Der.s"
-	"RENFE Lum 3+1 focos Tunel Der VRAB"
+	"LUM 3+1 focos Túnel Der VRAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -281,7 +281,7 @@ SignalShape (
 
 SignalShape (
 	"4luces.s"
-	"RENFE Lum 4 focos VRZA Permisiva"
+	"LUM 4 focos VRZA permisiva"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -296,7 +296,7 @@ SignalShape (
 
 SignalShape (
 	"4lucesmas1.s"
-	"RENFE Lum 5 focos VRZAB"
+	"LUM 4+1 focos VRZAB"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -311,7 +311,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1sinverde.s"
-	"RENFE Lum 3 focos RAB Entrada Sin Verde"
+	"LUM 3 focos RAB entrada sin verde"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -326,7 +326,7 @@ SignalShape (
 
 SignalShape (
 	"mono4luces.s"
-	"RENFE Lum Mono 4 focos VRAB Con caja"
+	"LUM Mono 4 focos VRAB con caja"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -341,7 +341,7 @@ SignalShape (
 
 SignalShape (
 	"mono4luces_izq.s"
-	"RENFE Lum Mono 4 focos Izq VRAB Con Caja"
+	"LUM Mono 4 focos Izq VRAB con caja"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -356,7 +356,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono4Focos_Retroceso.s"
-	"RENFE Lum Mono 4 focos RBBB Retroceso V2"
+	"LUM Mono 4 focos RBBB retroceso V2"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -370,7 +370,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono4Focos_Retroceso_Izq.s"
-	"RENFE Lum Mono 4 focos Izq RBBB Retroceso V2"
+	"LUM Mono 4 focos Izq RBBB retroceso V2"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -384,7 +384,7 @@ SignalShape (
 
 SignalShape (
 	"mono2luces.s"
-	"RENFE Lum Mono 2 focos RB Maniobras"
+	"LUM Mono 2 focos RB maniobras"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -398,7 +398,7 @@ SignalShape (
 
 SignalShape (
 	"ESRN_Mono2Focos_Maniobra.s"
-	"RENFE Lum Mono 2 focos RB Maniobras Pequeña"
+	"LUM Mono 2 focos RB maniobras pequeña"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -412,7 +412,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1sinverde2.s"
-	"RENFE Lum 3 focos RB Reg Maniobras"
+	"LUM 3 focos RB reg maniobras"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -426,7 +426,7 @@ SignalShape (
 
 SignalShape (
 	"SELULED2FOCOSMONOTOPES.s"
-	"RENFE Lum Mono 2 focos RR Topera"
+	"LUM Mono 2 focos RR topera"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -440,7 +440,7 @@ SignalShape (
 
 SignalShape (
 	"SELULED2FOCOSMONOTOPES_PQ.s"
-	"RENFE Lum Mono 2 focos RR Topera Pequeña"
+	"LUM Mono 2 focos RR topera pequeña"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -454,7 +454,7 @@ SignalShape (
 
 SignalShape (
 	"Cartel_Parada_Absoluta.s"
-	"Señal Fija Parada Absoluta Toperas"
+	"CARTEL Parada absoluta (toperas)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -468,7 +468,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesinrojo.s"
-	"RENFE Lum 3 focos VA Avanzada BLA"
+	"LUM 2 focos VA avanzada BLA (caja de 3)"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -482,7 +482,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1sinamarillo1.s"
-	"RENFE Lum 3+1 focos VRB Salida BLA"
+	"LUM 3+1 focos VRB salida BLA"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -497,7 +497,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1sinpostetunDER.s"
-	"RENFE Lum VRAB Entrada Tunel DER"
+	"LUM VRAB entrada Túnel Der"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -511,7 +511,7 @@ SignalShape (
 )
 SignalShape (
 	"3lucesmas1sinpostetunIZQ.s"
-	"RENFE Lum VRAB Entrada Tunel IZQ"
+	"LUM VRAB entrada Túnel Izq"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -527,7 +527,7 @@ SignalShape (
 
 SignalShape (
 	"3lucessinPDER.s"
-	"RENFE Lum VRA Tun DER"
+	"LUM VRA Túnel Der"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -542,7 +542,7 @@ SignalShape (
 
 SignalShape (
 	"3lucessinPIZQ.s"
-	"RENFE Lum VRA Tun IZQ"
+	"LUM VRA Túnel Izq"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -557,7 +557,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1sinpostesinA.s"
-	"RENFE Lum VRB Salida BEM BT BAU BLAB SP"
+	"LUM VRB salida BEM BT BAU BLAB sin poste"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -572,7 +572,7 @@ SignalShape (
 
 SignalShape (
 	"3lucesmas1sinverdesinposte.s"
-	"RENFE Lum RAB Entrada No Poste"
+	"LUM RAB entrada sin poste"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"
@@ -586,7 +586,7 @@ SignalShape (
 )
 SignalShape (
 	"3lucesmas1sinposte2.s"
-	"RENFE Lum VRAB Salida BAB No Poste"
+	"LUM VRAB salida BAB sin poste"
 	SignalSubObjs ( 16
 		SignalSubObj ( 0
 			"HEAD1"

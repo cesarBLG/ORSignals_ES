@@ -1,7 +1,7 @@
 
 SignalShape (
 	"oculta_parada_ato.s"
-	"Punto Parada ATO Doble"
+	"ATO Punto de parada doble"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -13,7 +13,7 @@ SignalShape (
 )
 SignalShape (
 	"oculta_parada_ato_simple.s"
-	"Punto Parada ATO Simple"
+	"ATO Punto de parada simple"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
