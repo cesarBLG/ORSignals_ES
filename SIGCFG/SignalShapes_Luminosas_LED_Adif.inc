@@ -1,7 +1,7 @@
 
 SignalShape (
     "SELULED2FOCOSMANIOBRA.s"
-    "Señal luminosa LED 2 focos MANIOBRA"
+    "LUM LED 2 focos maniobras"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -15,7 +15,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOSMONO.s"
-    "Señal luminosa LED MONO 4 focos RETROCESO"
+    "LUM LED Mono 4 focos retroceso"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -29,7 +29,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOSMONO_IZQ.s"
-    "Señal luminosa LED MONO 4 focos RETROCESO Izq"
+    "LUM LED Mono 4 focos retroceso Izq"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -43,7 +43,7 @@ SignalShape (
 
 SignalShape (
     "SELULED2FOCOSMONO.s"
-    "Señal luminosa LED MONO 2 focos MANIOBRA"
+    "LUM LED Mono 2 focos maniobras"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -58,7 +58,7 @@ SignalShape (
 
 SignalShape (
     "SELULED2FOCOSMONOALTOS.s"
-    "Señal luminosa LED Alta 2 focos MANIOBRA"
+    "LUM LED alta 2 focos maniobras"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -72,7 +72,7 @@ SignalShape (
 
 SignalShape (
     "SELULED2FOCOSMONOALTOS2.s"
-    "Señal luminosa LED Alta 2 focos RB"
+    "LUM LED alta 2 focos RB"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -86,7 +86,7 @@ SignalShape (
 
 SignalShape (
     "SELULED2FOCOSMONOBAJOS.s"
-    "Señal luminosa LED Baja 2 focos MANIOBRA"
+    "LUM LED baja 2 focos maniobras"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -100,7 +100,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOSMONO1.s"
-    "Señal luminosa LED MONO 4 focos VRBA"
+    "LUM LED Mono 4 focos VRBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -115,7 +115,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOSMONO1_IZQ.s"
-    "Señal luminosa LED MONO 4 focos VRBA Izq"
+    "LUM LED Mono 4 focos VRBA Izq"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -130,7 +130,7 @@ SignalShape (
 
 SignalShape (
     "SELULED5FOCOS.s" 
-    "Señal luminosa LED 5 focos VRBZA"
+    "LUM LED 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -145,7 +145,7 @@ SignalShape (
 
 SignalShape (
     "SELULED5FOCOS2.s" 
-    "Señal luminosa LED 5 focos Entrada Estaciones Terminales RBA"
+    "LUM LED 5 focos entrada estaciones terminales RBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -160,7 +160,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS.s" 
-    "Señal luminosa LED 4 focos VRBZ"
+    "LUM LED 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -175,7 +175,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS2.s" 
-    "Señal luminosa LED 4 focos VRBA"
+    "LUM LED 4 focos VRBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -190,7 +190,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS3.s" 
-    "Señal luminosa LED 4 focos VRZA"
+    "LUM LED 4 focos VRZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -205,7 +205,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS5.s" 
-    "Señal luminosa LED 4 focos Liberacion VRB"
+    "LUM LED 4 focos liberación VRB"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -219,7 +219,7 @@ SignalShape (
 )
 SignalShape (
     "SELULED4FOCOS4.s" 
-    "Señal luminosa LED 4 focos Avanzada VA"
+    "LUM LED 4 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -233,7 +233,7 @@ SignalShape (
 )
 SignalShape (
     "SELULED3FOCOS.s" 
-    "Señal luminosa LED 3 focos VRA"
+    "LUM LED 3 focos VRA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -248,7 +248,7 @@ SignalShape (
 
 SignalShape (
     "SELULED3FOCOS2.s" 
-    "Señal luminosa LED 3 focos VRZ"
+    "LUM LED 3 focos VRZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -263,13 +263,13 @@ SignalShape (
 
 SignalShape (
     "SELULED3FOCOS3.s" 
-    "Señal luminosa LED 3 focos Avanzada VA"
+    "LUM LED 3 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
             "Signal Head 1"
             SigSubType ( SIGNAL_HEAD )
-            SigSubSType ( "LED3VRA" )
+            SigSubSType ( "LED2VA_APREC2" )
             SignalFlags ( JN_LINK )
         )
         Include ( "sigcfg_head_caracteristicas.inc" )
@@ -278,7 +278,7 @@ SignalShape (
 
 SignalShape (
     "SELULED3FOCOS4.s" 
-    "Señal luminosa LED 3 focos VRB"
+    "LUM LED 3 focos VRB"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -293,7 +293,7 @@ SignalShape (
 
 SignalShape (
     "SELULED2FOCOS.s" 
-    "Señal luminosa LED 2 focos Avanzada VA"
+    "LUM LED 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -308,7 +308,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM5FOCOSI.s" 
-    "Señal luminosa LED SM IZQUIERDA 5 focos VRBZA"
+    "LUM LED sin mástil Izq 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -322,7 +322,7 @@ SignalShape (
 )
 SignalShape (
     "SELULEDSM5FOCOSI2.s" 
-    "Señal luminosa LED SM IZQUIERDA 5 focos Entrada Estaciones Terminales RBA"
+    "LUM LED sin mástil Izq 5 focos entrada estaciones terminales RBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -337,7 +337,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSI.s" 
-    "Señal luminosa LED SM IZQUIERDA 4 focos VRBZ"
+    "LUM LED sin mástil Izq 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -352,7 +352,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSI2.s" 
-    "Señal luminosa LED SM IZQUIERDA 4 focos VRBA"
+    "LUM LED sin mástil Izq 4 focos VRBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -367,7 +367,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSI3.s" 
-    "Señal luminosa LED SM IZQUIERDA 4 focos VRZA"
+    "LUM LED sin mástil Izq 4 focos VRZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -382,7 +382,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSI5.s" 
-    "Señal luminosa LED SM IZQUIERDA 4 focos Liberacion VRB"
+    "LUM LED sin mástil Izq 4 focos liberación VRB"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -396,7 +396,7 @@ SignalShape (
 )
 SignalShape (
     "SELULEDSM4FOCOSI4.s" 
-    "Señal luminosa LED SM IZQUIERDA 4 focos Avanzada VA"
+    "LUM LED sin mástil Izq 4 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -411,7 +411,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM3FOCOSI.s" 
-    "Señal luminosa LED SM IZQUIERDA 3 focos VRA"
+    "LUM LED sin mástil Izq 3 focos VRA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -426,7 +426,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM3FOCOSI2.s" 
-    "Señal luminosa LED SM IZQUIERDA 3 focos VRZ"
+    "LUM LED sin mástil Izq 3 focos VRZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -441,7 +441,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM3FOCOSI3.s" 
-    "Señal luminosa LED SM IZQUIERDA 3 focos Avanzada VA"
+    "LUM LED sin mástil Izq 3 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -456,7 +456,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM2FOCOSI.s" 
-    "Señal luminosa LED SM IZQUIERDA 2 focos Avanzada VA"
+    "LUM LED sin mástil Izq 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -471,7 +471,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM5FOCOSD.s" 
-    "Señal luminosa LED SM DERECHA 5 focos VRBZA"
+    "LUM LED sin mástil Der 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -486,7 +486,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM5FOCOSD2.s" 
-    "Señal luminosa LED SM DERECHA 5 focos Entrada Estaciones Terminales RBA"
+    "LUM LED sin mástil Der 5 focos entrada estaciones terminales RBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -501,7 +501,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSD.s" 
-    "Señal luminosa LED SM DERECHA 4 focos VRBZ"
+    "LUM LED sin mástil Der 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -516,7 +516,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSD2.s" 
-    "Señal luminosa LED SM DERECHA 4 focos VRBA"
+    "LUM LED sin mástil Der 4 focos VRBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -531,7 +531,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSD3.s" 
-    "Señal luminosa LED SM DERECHA 4 focos VRZA"
+    "LUM LED sin mástil Der 4 focos VRZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -546,7 +546,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM4FOCOSD5.s" 
-    "Señal luminosa LED SM DERECHA 4 focos Liberacion VRB"
+    "LUM LED sin mástil Der 4 focos liberación VRB"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -560,7 +560,7 @@ SignalShape (
 )
 SignalShape (
     "SELULEDSM4FOCOSD4.s" 
-    "Señal luminosa LED SM DERECHA 4 focos Avanzada VA"
+    "LUM LED sin mástil Der 4 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -575,7 +575,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM3FOCOSD.s" 
-    "Señal luminosa LED SM DERECHA 3 focos VRA"
+    "LUM LED sin mástil Der 3 focos VRA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -590,7 +590,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM3FOCOSD2.s" 
-    "Señal luminosa LED SM DERECHA 3 focos VRZ"
+    "LUM LED sin mástil Der 3 focos VRZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -605,7 +605,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM3FOCOSD3.s" 
-    "Señal luminosa LED SM DERECHA 3 focos Avanzada VA"
+    "LUM LED sin mástil Der 3 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -620,7 +620,7 @@ SignalShape (
 
 SignalShape (
     "SELULEDSM2FOCOSD.s" 
-    "Señal luminosa LED SM DERECHA 2 focos Avanzada VA"
+    "LUM LED sin mástil Der 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -636,7 +636,7 @@ SignalShape (
 
 SignalShape (
     "SELULED5FOCOSSP.s" 
-    "Señal luminosa LED 5 focos SIN POSTE VRBZA"
+    "LUM LED 5 focos sin poste VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -651,7 +651,7 @@ SignalShape (
 
 SignalShape (
     "SELULED5FOCOS2SP.s" 
-    "Señal luminosa LED 5 focos SIN POSTE Entrada Estaciones Terminales RBA"
+    "LUM LED 5 focos sin poste entrada estaciones terminales RBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -666,7 +666,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOSSP.s" 
-    "Señal luminosa LED 4 focos SIN POSTE VRBZ"
+    "LUM LED 4 focos sin poste VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -681,7 +681,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS2SP.s" 
-    "Señal luminosa LED 4 focos SIN POSTE VRBA"
+    "LUM LED 4 focos sin poste VRBA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -696,7 +696,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS3SP.s" 
-    "Señal luminosa LED 4 focos SIN POSTE VRZA"
+    "LUM LED 4 focos sin poste VRZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -711,7 +711,7 @@ SignalShape (
 
 SignalShape (
     "SELULED4FOCOS6SP.s" 
-    "Señal luminosa LED 4 focos SIN POSTE Liberacion VRB"
+    "LUM LED 4 focos sin poste liberación VRB"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -725,7 +725,7 @@ SignalShape (
 )
 SignalShape (
     "SELULED4FOCOS4SP.s" 
-    "Señal luminosa LED 4 focos SIN POSTE Avanzada VA"
+    "LUM LED 4 focos sin poste avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -739,7 +739,7 @@ SignalShape (
 )
 SignalShape (
     "SELULED3FOCOSSP.s" 
-    "Señal luminosa LED 3 focos SIN POSTE VRA"
+    "LUM LED 3 focos sin poste VRA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -754,7 +754,7 @@ SignalShape (
 
 SignalShape (
     "SELULED3FOCOS2SP.s" 
-    "Señal luminosa LED 3 focos SIN POSTE VRZ"
+    "LUM LED 3 focos sin poste VRZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -769,13 +769,13 @@ SignalShape (
 
 SignalShape (
     "SELULED3FOCOS3SP.s" 
-    "Señal luminosa LED 3 focos SIN POSTE Avanzada VA"
+    "LUM LED 3 focos sin poste avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
             "Signal Head 1"
             SigSubType ( SIGNAL_HEAD )
-            SigSubSType ( "LED3VRA" )
+            SigSubSType ( "LED2VA_APREC2" )
             SignalFlags ( JN_LINK )
         )
         Include ( "sigcfg_head_caracteristicas.inc" )
@@ -784,7 +784,7 @@ SignalShape (
 
 SignalShape (
     "SELULED3FOCOS4SP.s" 
-    "Señal luminosa LED 3 focos SIN POSTE VRB"
+    "LUM LED 3 focos sin poste VRB"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -799,7 +799,7 @@ SignalShape (
 
 SignalShape (
     "SELULED2FOCOSSP.s" 
-    "Señal luminosa LED 2 focos SIN POSTE Avanzada VA"
+    "LUM LED 2 focos sin poste avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"

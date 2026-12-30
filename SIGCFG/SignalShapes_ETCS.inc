@@ -1,7 +1,7 @@
 
 SignalShape (
     "etcs_pn.s"
-    "Paquete informacion paso a nivel ETCS"
+    "ETCS Paquete paso a nivel"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -13,7 +13,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_stopsr.s"
-    "Paquete Parar en SR"
+    "ETCS Paquete parar en SR"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -25,7 +25,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_aproxpn.s"
-    "Mensaje Aproximacion PN ETCS"
+    "ETCS Mensaje aproximación PN"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -37,7 +37,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_rbc.s"
-    "Conexion RBC ETCS"
+    "ETCS Conexión RBC"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -56,7 +56,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_aproxtunnel.s"
-    "Mensaje Aproximacion Túnel"
+    "ETCS Mensaje aproximación túnel"
     SignalSubObjs ( 6
         SignalSubObj ( 0
             "HEAD1"
@@ -70,7 +70,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_aproxviaducto.s"
-    "Mensaje Aproximacion Viaducto"
+    "ETCS Mensaje aproximación viaducto"
     SignalSubObjs ( 6
         SignalSubObj ( 0
             "HEAD1"
@@ -84,7 +84,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_aproxbridge.s"
-    "Mensaje Aproximacion Puente"
+    "ETCS Mensaje aproximación puente"
     SignalSubObjs ( 6
         SignalSubObj ( 0
             "HEAD1"
@@ -100,7 +100,7 @@ SignalShape (
 
 SignalShape (
     "etcs_mensaje_entrada_ertms.s"
-    "Mensaje Entrada ERTMS ETCS"
+    "ETCS Mensaje entrada ERTMS"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -115,7 +115,7 @@ SignalShape (
 
 SignalShape (
     "etcs_mensaje_salida_ertms.s"
-    "Mensaje Salida ERTMS ETCS"
+    "ETCS Mensaje salida ERTMS"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -130,7 +130,7 @@ SignalShape (
 
 SignalShape (
     "etcs_aproxsecc_lamina.s"
-    "Mensaje Aproximacion Seccionamiento de lámina ETCS"
+    "ETCS Mensaje aproximación seccionamiento de lámina"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -145,7 +145,7 @@ SignalShape (
 
 SignalShape (
     "etcs_aproxsecc_aislador.s"
-    "Mensaje Aproximacion Aislador de sección ETCS"
+    "ETCS Mensaje aproximación aislador de sección"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -159,7 +159,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_aproxsecc.s"
-    "Mensaje Aproximacion Seccionamiento ETCS"
+    "ETCS Mensaje aproximación seccionamiento"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -173,7 +173,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_ltv_desvios.s"
-    "ETCS restriccion de velocidad por desvio para señal en rojo"
+    "ETCS Restricción velocidad por desvío con señal en rojo"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -187,7 +187,7 @@ SignalShape (
 
 SignalShape (
     "etcs_inicioviaducto.s"
-    "Mensaje Inicio Viaducto"
+    "ETCS Mensaje inicio viaducto"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -199,7 +199,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_finviaducto.s"
-    "Mensaje Fin Viaducto"
+    "ETCS Mensaje fin viaducto"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -211,7 +211,7 @@ SignalShape (
 )
     SignalShape (
     "etcs_iniciopuente.s"
-    "Mensaje Inicio puente"
+    "ETCS Mensaje inicio puente"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -223,7 +223,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_finpuente.s"
-    "Mensaje Fin puente"
+    "ETCS Mensaje fin puente"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -235,7 +235,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_aproxzn.s"
-    "Mensaje Aproximacion ZN ETCS"
+    "ETCS Mensaje aproximación zona neutra"
     SignalSubObjs ( 6
     SignalSubObj ( 0
         "HEAD1"
@@ -277,7 +277,7 @@ SignalShape (
     )
 	SignalShape (
         "etcs_llegadazn.s"
-        "Mensaje Llegada ZN ETCS"
+        "ETCS Mensaje llegada zona neutra"
         SignalSubObjs ( 6
             SignalSubObj ( 0
                 "HEAD1"
@@ -319,7 +319,7 @@ SignalShape (
 )
 SignalShape (
 	"inicio_azul_zona_neutra.s"
-	"Cartel para indicar inicio de Zona Neutra F.Azul"
+	"CARTEL Zona neutra inicio (fondo azul)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -331,7 +331,7 @@ SignalShape (
 )
 SignalShape (
 	"inicio_blanco_zona_neutra.s"
-	"Cartel para indicar inicio de Zona Neutra F.Blanco"
+	"CARTEL Zona neutra inicio (fondo blanco)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -343,7 +343,7 @@ SignalShape (
 )
 SignalShape (
 	"fin_zona_neutra.s"
-	"Cartel para indicar fin de Zona Neutra"
+	"CARTEL Zona neutra fin"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -355,7 +355,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_fija.s"
-    "ETCS Baliza de relocalizacion"
+    "ETCS Baliza relocalización"
     SignalSubObjs ( 3
         SignalSubObj ( 0
             "HEAD1"
@@ -380,7 +380,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_conmutable.s"
-    "ETCS Baliza conmutable generica"
+    "ETCS Baliza conmutable genérica"
     SignalSubObjs ( 3
         SignalSubObj ( 0
             "HEAD1"
@@ -405,7 +405,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_ltv.s"
-    "ETCS baliza LTV, para limitaciones temporales de velocidad. Baliza 1/3"
+    "ETCS Baliza LTV limitación temporal (1/3)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -424,7 +424,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_infill_ma.s"
-    "ETCS Informacion via infill. Baliza 1/2"
+    "ETCS Baliza infill información vía (1/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -443,7 +443,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_infill_fija.s"
-    "ETCS Datos fijos infill. Baliza 2/2"
+    "ETCS Baliza infill datos fijos (2/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -462,7 +462,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_pie_ma.s"
-    "ETCS Informacion via pie de señal. Baliza 2/3"
+    "ETCS Baliza pie de señal información vía (2/3)"
     SignalSubObjs ( 3
         SignalSubObj ( 0
             "HEAD1"
@@ -487,7 +487,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_pie_n2.s"
-    "ETCS Informacion via N2. Baliza 1/2"
+    "ETCS Baliza pie de señal N2 (1/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -506,7 +506,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_pie_fija.s"
-    "ETCS Datos fijos pie de señal. Baliza 3/3"
+    "ETCS Baliza pie de señal datos fijos (3/3)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -525,7 +525,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_retroceso.s"
-    "ETCS Datos señal retroceso. Baliza 2/2"
+    "ETCS Baliza señal de retroceso (2/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -544,7 +544,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_default.s"
-    "ETCS baliza sin informacion, para determinar sentido de paso. Baliza 2/2"
+    "ETCS Baliza sin información, sentido de paso (1/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -563,7 +563,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_ls_main.s"
-    "ETCS baliza pie de señal Limited Supervision. Baliza 1/2"
+    "ETCS Baliza LS pie de señal (1/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -582,7 +582,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_ls_default.s"
-    "ETCS baliza de señal Limited Supervision. Baliza 2/2"
+    "ETCS Baliza LS señal (2/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -601,7 +601,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_ls_infill.s"
-    "ETCS baliza previa Limited Supervision. Baliza 1/2"
+    "ETCS Baliza LS previa (1/2)"
     SignalSubObjs ( 2
         SignalSubObj ( 0
             "HEAD1"
@@ -620,7 +620,7 @@ SignalShape (
 )
 SignalShape (
     "eurobaliza_ls_entry.s"
-    "ETCS baliza de entrada a zona LS en pruebas"
+    "ETCS Baliza LS entrada a zona (en pruebas)"
     SignalSubObjs ( 3
         SignalSubObj ( 0
             "HEAD1"
@@ -645,7 +645,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_level_marker.s"
-    "ETCS marcador de nivel"
+    "ETCS Marcador de nivel"
     SignalSubObjs ( 7
         SignalSubObj ( 0
             "HEAD1"
@@ -694,7 +694,7 @@ SignalShape (
 )
 SignalShape (
     "etcs_leveltr.s"
-    "ETCS paquete de transicion"
+    "ETCS Paquete transición de nivel"
     SignalSubObjs ( 9
         SignalSubObj ( 0
             "HEAD1"
@@ -710,7 +710,7 @@ SignalShape (
 
 SignalShape (
     "ESRNindagu_VELOCIDADLINK.s"
-    "Velocidad configurable activada por link para ETCS"
+    "ETCS Velocidad configurable por link (VELOCIDADLINK)"
     SignalSubObjs ( 7
         SignalSubObj ( 0
             "HEAD1"
@@ -759,7 +759,7 @@ SignalShape (
 )
 SignalShape (
     "ETCS_NV.s"
-    "Valores nacionales ETCS"
+    "ETCS Valores nacionales"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -772,7 +772,7 @@ SignalShape (
 
 SignalShape (
     "pantallaERTMS.s"
-    "Pantalla ERTMS Nivel 2"
+    "ETCS Pantalla ERTMS nivel 2"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"

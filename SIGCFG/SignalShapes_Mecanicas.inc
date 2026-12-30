@@ -1,7 +1,7 @@
 
 SignalShape (
 	"ESRNSemUnif3.s"
-	"ESRN Semaforo Principal"
+	"MEC Semáforo principal"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -14,7 +14,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemUnif3NAP.s"
-	"ESRN Semaforo Principal no Anuncio Parada"
+	"MEC Semáforo principal sin anuncio de parada"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -27,7 +27,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemUnif3E.s"
-	"ESRN Semaforo Entrada"
+	"MEC Semáforo entrada"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -41,7 +41,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemUnif3pt.s"
-	"ESRN Semaforo Principal (Puente)"
+	"MEC Semáforo principal (Puente)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -54,7 +54,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemUnif4.s"
-	"ESRN Semaforo Principal con autorización de rebase (Home)"
+	"MEC Semáforo principal con autorización de rebase"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"
@@ -73,7 +73,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemUnif4NAP.s"
-	"ESRN Semaforo Principal NO AP con autorización de rebase (Home)"
+	"MEC Semáforo principal sin anuncio de parada con autorización de rebase"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"
@@ -92,7 +92,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemUnif4pt.s"
-	"ESRN Semaforo Principal con autorización de rebase (Puente)"
+	"MEC Semáforo principal con autorización de rebase (Puente)"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"
@@ -111,7 +111,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemMan.s"
-	"ESRN Semaforo Maniobras (Home)"
+	"MEC Semáforo maniobras"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -124,7 +124,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemManpt.s"
-	"ESRN Semaforo Maniobras (Puente)"
+	"MEC Semáforo maniobras (Puente)"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -137,7 +137,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNPantPrin.s"
-	"ESRN Pantalla Principal"
+	"MEC Pantalla principal"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -150,7 +150,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNPantPrinE.s"
-	"ESRN Pantalla Entrada"
+	"MEC Pantalla entrada"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -164,7 +164,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNPantMani.s"
-	"ESRN Pantalla Maniobras"
+	"MEC Pantalla maniobras"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -177,7 +177,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNMonR.s"
-	"ESRN Mono Rojo"
+	"MEC Mono rojo"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -190,7 +190,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNMonV.s"
-	"ESRN Mono Maniobras"
+	"MEC Mono maniobras"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -203,7 +203,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNDiscAmar.s"
-	"ESRN Disco Amarillo (Distance)"
+	"MEC Disco amarillo"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"
@@ -222,7 +222,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNDiscRojo.s"
-	"ESRN Disco Rojo"
+	"MEC Disco rojo"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"
@@ -241,7 +241,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNDiscRoj1.s"
-	"ESRN Disco Rojo Andaluces"
+	"MEC Disco rojo Andaluces"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -254,7 +254,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNDiscRoj2.s"
-	"ESRN Disco Rojo Andaluces Triangulo"
+	"MEC Disco rojo Andaluces triángulo"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -267,7 +267,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNPuntProt.s"
-	"ESRN Punto Protegido"
+	"MEC Punto protegido"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -280,7 +280,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNPuntEntr.s"
-	"ESRN Punto Protegido Entrada"
+	"MEC Punto protegido entrada"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -294,7 +294,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNMarmitaInt.s"
-	"ESRN Marm. aguja Iz. Int."
+	"MEC Marmita aguja Izq interior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -308,7 +308,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNMarmitaExt.s"
-	"ESRN Marm. aguja Iz. Ext."
+	"MEC Marmita aguja Izq exterior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -322,7 +322,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNMarmitaIntD.s"
-	"ESRN Marm. aguja De. Int."
+	"MEC Marmita aguja Der interior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -336,7 +336,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNMarmitaExtD.s"
-	"ESRN Marm. aguja De. Ext."
+	"MEC Marmita aguja Der exterior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -350,7 +350,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNIndicInt.s"
-	"ESRN Ind. aguja Iz. Int."
+	"MEC Indicador aguja Izq interior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -364,7 +364,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNIndicExt.s"
-	"ESRN Ind. aguja Iz. Ext."
+	"MEC Indicador aguja Izq exterior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -378,7 +378,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNIndicIntD.s"
-	"ESRN Ind. aguja De. Int."
+	"MEC Indicador aguja Der interior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -392,7 +392,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNIndicExtD.s"
-	"ESRN Ind. aguja De. Ext."
+	"MEC Indicador aguja Der exterior"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -406,7 +406,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemDir3.s"
-	"ESRN Indicador de Dirección 3 brazos"
+	"MEC Indicador de dirección 3 brazos"
 	SignalSubObjs ( 3
 		SignalSubObj ( 0
 			"HEAD1"
@@ -434,7 +434,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemDir3pt.s"
-	"ESRN Indicador de Dirección 3 brazos (Puente)"
+	"MEC Indicador de dirección 3 brazos (Puente)"
 	SignalSubObjs ( 3
 		SignalSubObj ( 0
 			"HEAD1"
@@ -462,7 +462,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemDir2.s"
-	"ESRN Indicador de Dirección 2 brazos"
+	"MEC Indicador de dirección 2 brazos"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"
@@ -483,7 +483,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSemDir2pt.s"
-	"ESRN Indicador de Dirección 2 brazos (Puente)"
+	"MEC Indicador de dirección 2 brazos (Puente)"
 	SignalSubObjs ( 2
 		SignalSubObj ( 0
 			"HEAD1"

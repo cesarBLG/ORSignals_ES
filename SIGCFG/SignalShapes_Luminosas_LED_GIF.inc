@@ -1,7 +1,7 @@
 
 SignalShape (
     "GIFMONO2FOCOS.s"
-    "Señal luminosa GIF LED 2 focos MANIOBRA"
+    "LUM LED GIF 2 focos maniobras"
     SignalSubObjs ( 1
         SignalSubObj ( 0
             "HEAD1"
@@ -15,7 +15,7 @@ SignalShape (
 
 SignalShape (
     "GIF5FOCOS.s" 
-    "Señal luminosa GIF LED 5 focos VRBZA"
+    "LUM LED GIF 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -30,7 +30,7 @@ SignalShape (
 
 SignalShape (
     "GIF4FOCOS.s" 
-    "Señal luminosa GIF LED 4 focos VRBZ"
+    "LUM LED GIF 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -45,7 +45,7 @@ SignalShape (
 
 SignalShape (
     "GIF2FOCOS.s" 
-    "Señal luminosa GIF LED 2 focos Avanzada VA"
+    "LUM LED GIF 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -59,7 +59,7 @@ SignalShape (
 )
 SignalShape (
     "GIF5FOCOSIZ.s" 
-    "Señal luminosa GIF IZ LED 5 focos VRBZA"
+    "LUM LED GIF Izq 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -74,7 +74,7 @@ SignalShape (
 
 SignalShape (
     "GIF4FOCOSIZ.s" 
-    "Señal luminosa GIF IZ LED 4 focos VRBZ"
+    "LUM LED GIF Izq 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -89,7 +89,7 @@ SignalShape (
 
 SignalShape (
     "GIF4FOCOSIZ2.s" 
-    "Señal luminosa GIF IZ LED 4 focos Avanzada VA"
+    "LUM LED GIF Izq 4 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -104,7 +104,7 @@ SignalShape (
 
 SignalShape (
     "GIF2FOCOSIZ.s" 
-    "Señal luminosa GIF IZ LED 2 focos Avanzada VA"
+    "LUM LED GIF Izq 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -119,7 +119,7 @@ SignalShape (
 
 SignalShape (
     "GIF5FOCOSDE.s" 
-    "Señal luminosa GIF DE LED 5 focos VRBZA"
+    "LUM LED GIF Der 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -134,7 +134,7 @@ SignalShape (
 
 SignalShape (
     "GIF4FOCOSDE.s" 
-    "Señal luminosa GIF DE LED 4 focos VRBZ"
+    "LUM LED GIF Der 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -149,7 +149,7 @@ SignalShape (
 
 SignalShape (
     "GIF2FOCOSDE.s" 
-    "Señal luminosa GIF DE LED 2 focos Avanzada VA"
+    "LUM LED GIF Der 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -164,7 +164,7 @@ SignalShape (
 
 SignalShape (
     "GIF5FOCOSRDE.s" 
-    "Señal luminosa GIF R DE LED 5 focos VRBZA"
+    "LUM LED GIF recta Der 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -179,7 +179,7 @@ SignalShape (
 
 SignalShape (
     "GIF4FOCOSRDE.s" 
-    "Señal luminosa GIF R DE LED 4 focos VRBZ"
+    "LUM LED GIF recta Der 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -194,7 +194,7 @@ SignalShape (
 
 SignalShape (
     "GIF2FOCOSRDE.s" 
-    "Señal luminosa GIF R DE LED 2 focos Avanzada VA"
+    "LUM LED GIF recta Der 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -209,7 +209,7 @@ SignalShape (
 
 SignalShape (
     "GIF5FOCOSRIZ.s" 
-    "Señal luminosa GIF R IZ LED 5 focos VRBZA"
+    "LUM LED GIF recta Izq 5 focos VRBZA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -224,7 +224,7 @@ SignalShape (
 
 SignalShape (
     "GIF4FOCOSRIZ.s" 
-    "Señal luminosa GIF R IZ LED 4 focos VRBZ"
+    "LUM LED GIF recta Izq 4 focos VRBZ"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"
@@ -239,7 +239,7 @@ SignalShape (
 
 SignalShape (
     "GIF2FOCOSRIZ.s" 
-    "Señal luminosa GIF R IZ LED 2 focos Avanzada VA"
+    "LUM LED GIF recta Izq 2 focos avanzada VA"
     SignalSubObjs ( 16
         SignalSubObj ( 0
             "HEAD1"

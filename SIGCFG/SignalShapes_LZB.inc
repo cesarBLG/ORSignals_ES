@@ -1,7 +1,7 @@
 
 SignalShape (
 	"lzb_marker.s"
-	"Marcador línea lzb"
+	"LZB Marcador de línea"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -14,7 +14,7 @@ SignalShape (
 )
 SignalShape (
 	"lzb_start_marker.s"
-	"Marcador línea con lzb"
+	"LZB Marcador inicio de línea con LZB"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -27,7 +27,7 @@ SignalShape (
 )
 SignalShape (
 	"lzb_end_marker.s"
-	"Marcador línea fin de lzb"
+	"LZB Marcador fin de LZB"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"

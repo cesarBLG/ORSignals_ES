@@ -1,34 +1,118 @@
 
 	SignalShape (
-		"GIFPADEPAP7.s"
-		"RENFE Panel GIF DE PAP70 SIG EN APARA"
-		SignalSubObjs ( 1
+		"GIFPADEPAP.s"
+		"PANTALLA GIF Der PAP"
+		SignalSubObjs ( 8
 			SignalSubObj ( 0
 				"HEAD1"
 				"Signal Head 1"
 				SigSubType ( SIGNAL_HEAD )
-				SigSubSType ( "GIFDEPAP70SOLOAPARA" )
+				SigSubSType ( "GIFDEPAP" )
+			)
+			SignalSubObj ( 1
+				"DECOR"
+				"Siguiente Anuncio de Parada"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 2
+				"DECOR"
+				"Siguiente Anuncio de Precaucion"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 3
+				"DECOR"
+				"Siguiente Preanuncio de Parada"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 4
+				"DECOR"
+				"Sumar 10km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 5
+				"DECOR"
+				"Sumar 20km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 6
+				"DECOR"
+				"Sumar 40km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 7
+				"DECOR"
+				"Sumar 80km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
 			)
 		)
 	)
 	
 	
 	SignalShape (
-		"GIFPAIZPAP7.s"
-		"RENFE Panel GIF IZ PAP70 SIG EN APARA"
-		SignalSubObjs ( 1
+		"GIFPAIZPAP.s"
+		"PANTALLA GIF Izq PAP"
+		SignalSubObjs ( 8
 			SignalSubObj ( 0
 				"HEAD1"
 				"Signal Head 1"
 				SigSubType ( SIGNAL_HEAD )
-				SigSubSType ( "GIFIZPAP70SOLOAPARA" )
+				SigSubSType ( "GIFIZPAP" )
+			)
+			SignalSubObj ( 1
+				"DECOR"
+				"Siguiente Anuncio de Parada"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 2
+				"DECOR"
+				"Siguiente Anuncio de Precaucion"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 3
+				"DECOR"
+				"Siguiente Preanuncio de Parada"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 4
+				"DECOR"
+				"Sumar 10km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 5
+				"DECOR"
+				"Sumar 20km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 6
+				"DECOR"
+				"Sumar 40km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
+			)
+			SignalSubObj ( 7
+				"DECOR"
+				"Sumar 80km/h"
+				SigSubType ( DECOR )
+				SignalFlags ( OPTIONAL )
 			)
 		)
 	)
 	
 		SignalShape (
 		"GIFIZ60D2.s"
-		"GIF Panel Aguja Izquierda 60 Der Av SP"
+		"PANTALLA GIF Izq Aguja 60 Der Av sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -42,7 +126,7 @@
 
 	SignalShape (
 		"GIFIZ60I2.s"
-		"GIF Panel Aguja Izquierda 60 Izq Av SP"
+		"PANTALLA GIF Izq Aguja 60 Izq Av sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -56,7 +140,7 @@
 
 		SignalShape (
 		"GIFDE60D2.s"
-		"GIF Panel Aguja Derecha 60 Der Av SP"
+		"PANTALLA GIF Der Aguja 60 Der Av sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -70,7 +154,7 @@
 
 	SignalShape (
 		"GIFDE60I2.s"
-		"GIF Panel Aguja Derecha 60 Izq Av SP"
+		"PANTALLA GIF Der Aguja 60 Izq Av sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -86,7 +170,7 @@
 	
 	SignalShape (
 		"GIFIZ60D.s"
-		"GIF IZ Panel Aguja 60 Derecha Avanzada SP"
+		"PANTALLA GIF Izq Aguja 60 Der avanzada sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -100,7 +184,7 @@
 
 	SignalShape (
 		"GIFIZ60I.s"
-		"GIF IZ Panel Aguja 60 Izquierda Avanzada SP"
+		"PANTALLA GIF Izq Aguja 60 Izq avanzada sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -113,7 +197,7 @@
 	)
 	SignalShape (
 		"GIFDE60D.s"
-		"GIF DE Panel Aguja 60 Derecha Avanzada SP"
+		"PANTALLA GIF Der Aguja 60 Der avanzada sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"
@@ -127,7 +211,7 @@
 
 	SignalShape (
 		"GIFDE60I.s"
-		"GIF DE Panel Aguja 60 Izquierda Avanzada SP"
+		"PANTALLA GIF Der Aguja 60 Izq avanzada sin poste"
 		SignalSubObjs ( 1
 			SignalSubObj ( 0
 				"HEAD1"

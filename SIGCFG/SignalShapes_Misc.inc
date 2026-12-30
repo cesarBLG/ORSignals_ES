@@ -1,7 +1,7 @@
 
 SignalShape (
 	"PN.s"
-	"RENFE Senal Paso a nivel"
+	"PN Señal paso a nivel"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -14,7 +14,7 @@ SignalShape (
 
 SignalShape (
 	"Pedal_PN.s"
-	"RENFE Pedal Paso a nivel"
+	"PN Pedal paso a nivel"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -27,7 +27,7 @@ SignalShape (
 
 SignalShape (
 	"OPN.s"
-	"RENFE Adicional SPN"
+	"PN Adicional SPN"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -40,7 +40,7 @@ SignalShape (
 
 SignalShape (
 	"OLPN.s"
-	"RENFE Senal Oculta Paso a nivel"
+	"PN Oculta paso a nivel"
 	SignalSubObjs ( 3
 		SignalSubObj ( 0
 			"HEAD1"
@@ -65,7 +65,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNIndSal.s"
-	"RENFE Panel Indicadora de salida"
+	"INDICADORA Salida"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -78,7 +78,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNIndSalPuntos.s"
-	"RENFE Panel Indicadora de salida puntos"
+	"INDICADORA Salida puntos"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -91,7 +91,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_EAEC.s"
-	"RENFE Panel EAEC"
+	"EAEC Panel"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -104,7 +104,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNindagu_EAEC_aux.s"
-	"RENFE Panel EAEC aux"
+	"EAEC Panel aux"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -117,7 +117,7 @@ SignalShape (
 
 SignalShape (
 	"ESRNSEMT.s"
-	"RENFE Panel Indicadora Electrica MT Av SP"
+	"INDICADORA Eléctrica MT Av sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -130,7 +130,7 @@ SignalShape (
 
 SignalShape (
 	"dirID.s"
-	"RENFE Lum Dire Izq-Der No poste"
+	"LUM Indicador dirección Izq-Der sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -144,7 +144,7 @@ SignalShape (
 
 SignalShape (
 	"dirIF.s"
-	"RENFE Lum Dire Izq-Frt No poste"
+	"LUM Indicador dirección Izq-Frente sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
@@ -158,7 +158,7 @@ SignalShape (
 
 SignalShape (
 	"dirDF.s"
-	"RENFE Lum Dire Frn-Der No poste"
+	"LUM Indicador dirección Frente-Der sin poste"
 	SignalSubObjs ( 1
 		SignalSubObj ( 0
 			"HEAD1"
